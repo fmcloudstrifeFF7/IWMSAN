@@ -1,0 +1,8 @@
+IWMSAN 1.5.5  -  "I Wear My Sunglasses At Night"
+Created by Frank Mazzola and Katelyn Rogers, with Claude.
+
+A standalone Meta AI / Ray-Ban Meta smart-glasses forensic parser.
+The artifact mapping is based on the research and presentations of
+Frank Mazzola and Katelyn Rogers ("Meta Glasses & Meta AI App Forensics").
+
+This file ships with the application.

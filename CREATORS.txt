@@ -1,0 +1,17 @@
+IWMSAN - "I Wear My Sunglasses At Night"
+Meta AI / Ray-Ban Meta smart-glasses forensic parser
+
+CREATORS
+  Frank Mazzola
+  Katelyn Rogers
+  with Claude
+
+WHY THIS EXISTS
+  Built to help investigators and practitioners on a budget. Free to download,
+  free to use, open source, no paid tools and no code-signing certificate required.
+
+Artifact mapping is based on the research and presentations of
+Frank Mazzola and Katelyn Rogers ("Meta Glasses & Meta AI App Forensics").
+
+DISCLAIMER
+  For authorized examinations only. Provided as-is, with no warranty.
